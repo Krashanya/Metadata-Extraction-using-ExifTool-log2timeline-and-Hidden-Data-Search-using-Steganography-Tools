@@ -57,6 +57,9 @@ exiftool -r /path/to/folder
 - ```-time:all: Show only timestamps```
 
 - ```-GPSLatitude -GPSLongitude: Extract GPS data```
+- 
+
+<img width="572" height="440" alt="image" src="https://github.com/user-attachments/assets/9963c57b-4e76-4365-b688-a632f5b04b3b" />
 
 
 
@@ -74,11 +77,15 @@ steghide embed -cf /home/kali/Downloads/wallpaper.jpg -ef /home/kali/Downloads/s
 ```
 
 
+<img width="552" height="437" alt="image" src="https://github.com/user-attachments/assets/cd5a0c59-7cb0-4287-8eae-310ae8343473" />
+
 - **Extract hidden data:**
 ```
 steghide extract -sf hidden.jpg
 
 ```
+
+<img width="541" height="413" alt="image" src="https://github.com/user-attachments/assets/e4e54124-4d4b-426e-8a3d-1868162157e4" />
 
 
 ### Using binwalk – for file analysis
@@ -89,6 +96,9 @@ binwalk suspicious.jpg
 ```bash
 binwalk /home/kali/Downloads/wallpaper.jpg
 ```
+
+<img width="557" height="397" alt="image" src="https://github.com/user-attachments/assets/5f46e35c-a185-42ea-990e-7e8cee4cd78b" />
+
 
 
 ## RESULT:
